@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SoundBoard: מנהלי הצגה ומופעים</title>
+<meta name="description" content="לוח סאונד למופעים חיים. להורדה באייפון, באייפד ובאנדרואיד.">
+<meta property="og:title" content="SoundBoard: מנהלי הצגה ומופעים">
+<meta property="og:description" content="לוח סאונד למופעים חיים. להורדה באייפון, באייפד ובאנדרואיד.">
+<meta property="og:image" content="https://mase101010.github.io/soundboard-app/get/share.jpg">
+<meta property="og:url" content="https://mase101010.github.io/soundboard-app/get/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../icon.png">
+<script>
+(function () {
+  var ua = navigator.userAgent, he = /^(he|iw)/i.test(navigator.language || '');
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  window.STORE = ios ? 'ios' : /Android/i.test(ua) ? 'android' : '';
+  window.HE = he;
+  var to = { ios: 'https://apps.apple.com/app/id6851725534', android: 'https://play.google.com/store/apps/details?id=com.soundboardforartists.app' }[window.STORE];
+  if (to && !/[?&]stay/.test(location.search)) location.replace(to);
+})();
+</script>
+<style>@font-face{font-family:Rubik;src:url(../Rubik.woff2);font-weight:300 900}*{box-sizing:border-box}body{font-family:Rubik,Arial,sans-serif;color:#f4efe6;background:#1b1613;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px 20px;text-align:center}main{width:100%;max-width:380px}img{width:120px;height:120px;border-radius:27px}h1{font-size:27px;line-height:1.2;margin:20px 0 8px}p{font-size:17px;line-height:1.5;color:#d5c9ba;margin:0 0 26px}a{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:16px;background:#ff9d2e;color:#1b1613;font-size:18px;font-weight:600;text-decoration:none;margin-top:12px}a:focus-visible{outline:3px solid #fff;outline-offset:3px}</style>
+</head>
+<body>
+<main>
+<img src="../icon.png" alt="">
+<h1 id="t">SoundBoard: מנהלי הצגה ומופעים</h1>
+<p id="d">לוח סאונד למופעים חיים: שירים, קיואים ואפקטים בלחיצה אחת.</p>
+<a id="ios" href="https://apps.apple.com/app/id6851725534">הורדה לאייפון ולאייפד</a>
+<a id="android" href="https://play.google.com/store/apps/details?id=com.soundboardforartists.app">הורדה לאנדרואיד</a>
+</main>
+<script>
+var $ = function (i) { return document.getElementById(i); };
+if (!HE) { document.documentElement.lang = 'en'; document.documentElement.dir = 'ltr'; $('t').textContent = 'SoundBoard: Stage & Shows'; $('d').textContent = 'A sound pad board for live shows: songs, cues and effects with one tap.'; $('ios').textContent = 'Download for iPhone and iPad'; $('android').textContent = 'Download for Android'; }
+if (STORE) $(STORE === 'ios' ? 'android' : 'ios').style.display = 'none';
+</script>
+</body>
+</html>
